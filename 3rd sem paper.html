@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CSAI 3rd Sem Papers</title>
+<meta name="claude:search" content="Previous year question paper PDFs for RTU B.Tech CSAI 3rd semester. Pick a subject and open a paper by year. It has a doomsday meteor storm theme with a flying robot and empty slots for missing years.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1fb;--sheet:#fff;--ink:#17204d;--mute:#566092;--line:#cdd4f0;--hi:#ffe14a;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1430;--sheet:#19204a;--ink:#eef0ff;--mute:#a9b1de;--line:#333d75}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1430;--sheet:#19204a;--ink:#eef0ff;--mute:#a9b1de;--line:#333d75}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Instrument Sans',system-ui,sans-serif}
+main,header,footer{max-width:900px;margin:auto;padding:0 18px}
+header{padding-top:44px;padding-bottom:24px}
+h1,h2,.yr{font-family:'Bricolage Grotesque',system-ui,sans-serif}
+h1{font-size:clamp(2.6rem,10vw,5.6rem);line-height:.95;margin:0 0 16px;font-weight:800;letter-spacing:-.02em}
+header p{margin:6px 0;color:var(--mute)}
+.by{display:inline-block;background:var(--hi);color:#17204d;font-weight:600;padding:4px 12px;transform:rotate(-1.5deg);margin-top:10px}
+nav{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-end}
+nav button{font:600 .95rem 'Instrument Sans',system-ui,sans-serif;border:0;border-radius:12px 12px 0 0;padding:10px 15px;background:var(--c);color:#fff;cursor:pointer}
+nav button[aria-pressed=true]{padding-bottom:18px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+#sheet{background:var(--sheet);border-top:8px solid var(--c);padding:22px;border-radius:0 0 14px 14px}
+h2{margin:0;font-size:1.7rem;line-height:1.15}
+#count{color:var(--mute);margin:4px 0 14px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);padding:12px 0}
+.yr{font-size:1.7rem;font-weight:800;width:3.2em;flex:none}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+a.pdf{color:var(--ink);text-decoration:none;font-weight:600;border:2px solid var(--c);border-radius:8px;padding:7px 14px}
+a.pdf:hover{background:var(--hi);color:#17204d;border-color:var(--hi)}
+.empty .yr{color:var(--mute);opacity:.6}
+.soon{color:var(--mute);border:2px dashed var(--line);border-radius:8px;padding:7px 14px}
+footer{text-align:center;color:var(--mute);padding-top:28px;padding-bottom:36px}
+
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:dark;--bg:#0b0a24;--sheet:#17153d;--ink:#f3f1ff;--mute:#b4afe0;--line:#38337a;--hi:#4ef2e0}
+body{background:radial-gradient(circle at 50% -10%,#4b1d78,var(--bg) 60%) fixed var(--bg);overflow-x:hidden}
+header,main,footer{position:relative;z-index:1}
+header{text-align:center}
+h1{text-shadow:0 0 18px #c147ff,4px 4px 0 #5a1c8c}
+.by{color:#0b0a24;animation:glow 1.6s infinite alternate;font-size:1.15rem}
+@keyframes glow{to{box-shadow:0 0 28px var(--hi);transform:rotate(1.5deg) scale(1.05)}}
+nav button{filter:brightness(1.15)}
+a.pdf:hover{color:#0b0a24;transform:translateY(-3px) scale(1.06)}
+a.pdf{transition:.2s}
+li{animation:in .4s both}
+@keyframes in{from{opacity:0;transform:translateX(-30px)}}
+.bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;display:flex;flex-direction:column;justify-content:space-around;opacity:.09}
+.bg div,.tick div{white-space:nowrap;width:max-content;animation:run 25s linear infinite}
+.bg div{font:800 4.5rem 'Bricolage Grotesque',system-ui,sans-serif}
+.bg div:nth-child(even){animation-direction:reverse}
+.tick{position:relative;z-index:1;overflow:hidden;background:var(--hi);color:#0b0a24;font-weight:600;padding:8px 0}
+.tick div{animation-duration:18s}
+@keyframes run{to{transform:translateX(-50%)}}
+.owl{width:130px;display:block;margin:0 auto 8px;animation:fly 2.5s ease-in-out infinite alternate}
+@keyframes fly{to{transform:translateY(-12px) rotate(4deg)}}
+#blast{display:block;margin:18px auto 0;font:800 1.1rem 'Bricolage Grotesque',system-ui,sans-serif;background:#c147ff;color:#0b0a24;border:0;border-radius:40px;padding:12px 24px;cursor:pointer;box-shadow:0 6px 0 #5a1c8c}
+#blast:active{transform:translateY(5px);box-shadow:none}
+.fx{position:fixed;left:50%;top:50%;pointer-events:none;z-index:9;font-weight:800;color:var(--hi);animation:boom 1.3s ease-out forwards}
+@keyframes boom{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+:root,:root[data-theme=dark],:root[data-theme=light]{--bg:#120509;--sheet:#1f1016;--line:#5a2b30;--mute:#d3aeb0;--hi:#c9ff5c}
+body{background:linear-gradient(#120509 30%,#4a0f12 75%,#8a2b0c) fixed}
+header{padding-top:28px}
+.bot{width:150px;display:block;margin:0 auto;animation:hover 3s ease-in-out infinite alternate;filter:drop-shadow(0 0 16px #3fbf7f)}
+@keyframes hover{from{transform:translate(-60px,6px) rotate(-8deg)}to{transform:translate(60px,-10px) rotate(8deg)}}
+.jet{animation:jet .2s infinite alternate;transform-origin:60px 103px}
+@keyframes jet{to{transform:scaleY(.5)}}
+.met{position:fixed;top:-10vh;width:3px;height:90px;background:linear-gradient(transparent,#ffb347);border-radius:3px;pointer-events:none;animation:fall 3s linear infinite;transform:rotate(35deg)}
+@keyframes fall{to{translate:-70vh 120vh}}
+#blast{background:#c9ff5c;color:#120509;box-shadow:0 6px 0 #4d6b12}
+@media(prefers-reduced-motion:reduce){.met{display:none}}
+.bot.run{position:fixed;left:0;top:0;width:90px;margin:0;animation:none;transition:transform .5s;pointer-events:none;z-index:8}
+.say{position:fixed;left:0;top:0;transition:transform .5s;pointer-events:none;z-index:8;background:#fff;color:#120509;font-size:.8rem;font-weight:600;padding:2px 8px;border-radius:10px}
+h3{margin:8px 0 0;font-size:1.1rem}
+li.yt{display:block;overflow:hidden;animation:none}
+.yt a{display:block;background:#e62117;color:#fff;border-radius:10px;padding:12px 0;font-weight:600;text-decoration:none;overflow:hidden}
+.yt div{width:max-content;white-space:pre;animation:run 14s linear infinite}
+.yt a:hover div{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+#sheet{margin-bottom:36px}
+</style>
+</head>
+<body>
+<header>
+<svg class="bot" viewBox="0 0 120 120" role="img" aria-label="Udta hua study robot"><path d="M60 22V8" stroke="#8dffb0" stroke-width="4"/><circle cx="60" cy="8" r="6" fill="#8dffb0"/><rect x="24" y="22" width="72" height="52" rx="26" fill="#3fbf7f"/><rect x="34" y="34" width="52" height="26" rx="13" fill="#08120d"/><circle cx="48" cy="47" r="6" fill="#8dffb0"/><circle cx="72" cy="47" r="6" fill="#8dffb0"/><rect x="40" y="78" width="40" height="24" rx="8" fill="#2c8f63"/><path class="jet" d="M48 103L53 119L58 103ZM62 103L67 119L72 103Z" fill="#c9ff5c"/></svg>
+<p>CSAI 3rd sem ke RTU papers. Exam aa raha hai, hathiyaar uthao!</p>
+<button id="blast">Backlog ko udao</button>
+</header>
+<main>
+<nav id="tabs" aria-label="Subjects"></nav>
+<section id="sheet"><h2 id="name"></h2><p id="count"></p><ul id="list"></ul></section>
+</main>
+<script>
+// Naya paper add karna ho: us subject mein  saal:[["Label","PDF ka poora https link"]]  likh do.
+const B="https://www.ersahilkagyan.com/QPapers/CS/3rdsem/";
+const p=(f,l="Open PDF")=>[l,f];
+const f="btech-cs-it-3-sem-";
+const S=[
+{n:"Advanced Maths",full:"Advanced Engineering Mathematics",c:"#3650c8",y:{
+2026:[p("3rd sem AEM 2026.pdf")],2025:[p("3rd sem AEM 2025.pdf")],
+2024:[p(f+"advanced-engineering-mathematics-3e1201-feb-2024.pdf","Feb 2024")],
+}},
+{n:"Digital Electronics",c:"#b5354f",y:{
+2026:[p("3rd sem DE 2026.pdf")],2025:[p("3rd sem DE 2025.pdf")],2024:[p("3rd sem DE 2024.pdf")],
+2023:[p(f+"digital-electronics-3e1203-feb-2023.pdf","Feb 2023")],
+2022:[p("DE_2022.pdf")],}},
+{n:"Software Engg",full:"Software Engineering",c:"#0f766e",y:{
+2026:[p("SE 2026.pdf")],2025:[p("SE Jan 2025.pdf","Jan 2025")],2024:[p(f+"software-engineering-3e1205-feb-2024.pdf","Feb 2024")],
+2022:[p("SE_2022.pdf")],}},
+{n:"OOPs",full:"Object Oriented Programming",c:"#7a3fb5",y:{
+2026:[p("3rd sem oop 2026.pdf")],2025:[p("3rd sem oop 2025.pdf")],
+2024:[p("3rd sem oop 2024.pdf"),p(f+"object-oriented-programming-3e1204-feb-2024.pdf","Feb 2024")],
+2022:[p("OOP_2022.pdf")],
+}},
+{n:"MEFA",full:"Managerial Economics and Financial Accounting",c:"#a8530f",y:{
+2026:[p("MEFA 2026.pdf")],2025:[p("MEFA Jan 2025.pdf","Jan 2025")],
+2024:[p("btech-3-sem-managerial-economics-and-financial-accounting-3e1200-feb-2024.pdf","Feb 2024")],
+2023:[p("btech-3-sem-managerial-economics-and-financial-accounting-3e1200-feb-2023.pdf","Feb 2023")],
+2022:[p("MEFA_2022.pdf")],}},
+{n:"DSA",full:"Data Structures and Algorithms",c:"#2f6b2a",y:{
+2026:[p("DSA 2026.pdf")],2025:[p("DSA Jan 2025.pdf","Jan 2025")],
+2024:[p(f+"data-structures-and-algorithms-3e1202-feb-2024.pdf","Feb 2024")],
+2023:[p(f+"data-structures-and-algorithms-3e1202-feb-2023.pdf","Feb 2023")],
+2022:[p("DSA_2022.pdf")],}}];
+const add=(i,y,f,l="Open PDF")=>(S[i].y[y]||=[]).push([l,f]);
+for(const y of [2019,2018,2017,2016,2014,2013,2012])add(0,y,`AEM1_${y}.pdf`,"AEM-I");
+add(0,2022,"AEM1_2022.pdf","AEM-I");
+add(0,2023,"btech-3-sem-advance-engineering-mathematics-1-3e1206-feb-2023.pdf","AEM-I (common)");
+add(0,2024,"AEM 2024 AIDS.pdf","AI-DS paper");
+for(const [i,c,ys] of [[1,"DE",[2019,2018,2016,2013,2012]],[2,"SE",[2019,2018,2014,2013]],[3,"OOP",[2019,2018,2017,2016,2014]],[5,"DSA",[2019,2018,2017,2016,2014,2012]]])for(const y of ys)add(i,y,`${c}_${y}.pdf`);
+add(3,2016,"OOP_Jan_2016.pdf","Jan 2016");
+add(4,2019,"../4thsem/MEFA-2019-4sem.pdf","4th sem paper");
+const $=id=>document.getElementById(id);
+function show(i){
+  const s=S[i];
+  [...$("tabs").children].forEach((b,j)=>b.setAttribute("aria-pressed",i===j));
+  $("sheet").style.setProperty("--c",s.c);
+  $("name").textContent=s.full||s.n;
+  let top="",rest="";
+  const ok=u=>/3e120[0-5]/.test(u);
+  const row=(y,l)=>`<li class="${l.length?"":"empty"}" style="animation-delay:${(2026-y)*30}ms"><span class="yr">${y}</span><span class="links">${l.length?l.map(([t,u])=>`<a class="pdf" target="_blank" rel="noopener" href="${new URL(u,B).href}">${t}</a>`).join(""):'<span class="soon">Paper jald add hoga</span>'}</span></li>`;
+  for(let y=2026;y>=2012;y--){
+    const l=s.y[y]||[],a=l.filter(x=>ok(x[1])),b=l.filter(x=>!ok(x[1]));
+    if(a.length)top+=row(y,a);
+    if(b.length||!l.length)rest+=row(y,b);
+  }
+  $("count").textContent="";
+  $("list").innerHTML=`<li><h3>⭐ CSAI code match papers</h3></li>${top}<li class="yt"><a href="https://www.youtube.com/@MGCK_UNIVERSE" target="_blank" rel="noopener"><div>${"▶ This site made by Mohit Gupta • Subscribe to our channel MGCK UNIVERSE ".repeat(2)}</div></a></li><li><h3>📚 CSAI padhai ke liye baaki papers (branch/code khud check karein)</h3></li>${rest}`;
+}
+S.forEach((s,i)=>{const b=document.createElement("button");b.textContent=s.n;b.style.setProperty("--c",s.c);b.onclick=()=>show(i);$("tabs").append(b)});
+show(0);
+for(let i=0;i<10;i++){const m=document.createElement("i");m.className="met";m.style.cssText=`left:${10+i*13}%;animation-delay:${-i*.7}s;animation-duration:${2.5+i%3}s`;document.body.prepend(m)}
+$("blast").onclick=()=>{for(let i=0;i<40;i++){const e=document.createElement("span");e.className="fx";e.textContent=["☄","★","⚡","A+"][i%4];
+e.style.cssText=`--x:${(Math.random()-.5)*100}vw;--y:${(Math.random()-.5)*100}vh;--r:${Math.random()*720}deg`;document.body.append(e);setTimeout(()=>e.remove(),1400)}};
+
+const bot=document.querySelector(".bot"),say=document.createElement("div");
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+document.body.append(bot,say);bot.classList.add("run");say.className="say";
+let x=20,y=90;
+const go=(a,b,t)=>{x=Math.max(5,Math.min(innerWidth-95,a));y=Math.max(5,Math.min(innerHeight-95,b));bot.style.transform=`translate(${x}px,${y}px)`;say.style.transform=`translate(${x}px,${Math.max(0,y-28)}px)`;say.textContent=t};
+const flee=e=>{const dx=x+45-e.clientX,dy=y+45-e.clientY;if(Math.hypot(dx,dy)<130){const edge=x<20||x>innerWidth-115||y<20||y>innerHeight-115;
+edge?go(Math.random()*innerWidth,Math.random()*innerHeight,"Phir bach gaya!"):go(x+dx*1.5,y+dy*1.5,["Pakad ke dikhao!","Padhai karo!","Arre arre!"][Math.random()*3|0])}};
+addEventListener("pointermove",flee);addEventListener("pointerdown",flee);
+go(x,y,"Hi!");setInterval(()=>go(Math.random()*innerWidth,Math.random()*innerHeight,"Udte udte..."),3500)}
+</script>
+</body>
+</html>
